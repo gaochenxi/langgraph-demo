@@ -84,7 +84,6 @@ def simple_hybrid_node(state: HybridState, config: RunnableConfig):
 这个实现完美体现了12-Factor Agents的"掌控你的提示"原则！
 
 ## 原理分析
-
 client中使用了langGraph的Sdk和langServer进行交互，调用了runClient的create接口，本质上就是请求了langServer的 background run接口(http://127.0.0.1:2025/threads/123e4567-e89b-12d3-a456-426614174000/runs)
 
 由于LangGraph Server源码并未开源，此处只能推测/threads/123e4567-e89b-12d3-a456-426614174000/runs 接口内，将input （词典类型）转为 当前Graph对应的State类型，并通过graph 的invoke接口请求agent，所以 只要input 词典中的字段和结构化的State成员字段名对齐即可 通过State获取到对应字段的信息

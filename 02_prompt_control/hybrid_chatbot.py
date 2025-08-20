@@ -2,7 +2,6 @@
 简化的混合参数传递聊天机器人
 演示Input（State）和Config两种参数传递方式
 """
-
 import getpass
 import os
 from typing import TypedDict, Annotated, Optional

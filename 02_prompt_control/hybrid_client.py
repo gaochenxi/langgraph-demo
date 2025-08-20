@@ -2,7 +2,6 @@
 简化的混合参数传递客户端
 演示如何在同一个调用中使用Input和Config传递不同参数
 """
-
 import asyncio
 import uuid
 from langchain_core.messages import HumanMessage
