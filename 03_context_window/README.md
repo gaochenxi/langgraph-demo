@@ -12,16 +12,17 @@
 
 ### 上下文维度
 #### 持久化
-LongTime ： 通过Store获取 参考demo中用户的运动偏好
-ShortTime： Session内的Messages处理 均通过State实现
+- LongTime ： 通过Store获取 参考demo中用户的运动偏好
+- ShortTime： Session内的Messages处理 均通过State实现
 
 #### 处理手段
-压缩：通过官方的SummarizationNode节点实现
-截断：
-    物理删除：从原始Messages中物理删除 通过RemoveMessage实现
-    逻辑删除：在state中构造独立于原始消息的新key保存Trim结果，通过官方trim_messages工具实现
-过滤：
-    自定义了filter_tool_messages函数，根据message特点自定义过滤规则
+- 压缩：
+    - 通过官方的SummarizationNode节点实现
+- 截断：
+    - 物理删除：从原始Messages中物理删除 通过RemoveMessage实现
+    - 逻辑删除：在state中构造独立于原始消息的新key保存Trim结果，通过官方trim_messages工具实现
+- 过滤：
+    - 自定义了filter_tool_messages函数，根据message特点自定义过滤规则
 
 ### Context 配合Prompt模版构造理想的Prompt
 
